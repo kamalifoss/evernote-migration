@@ -1,0 +1,14 @@
+{
+  "AI": "topic/ai",
+  "人工智能": "topic/ai",
+  "Obsidian": "topic/obsidian",
+  "知识管理": "topic/knowledge-management",
+  "MCP": "topic/mcp",
+  "总结": "type/summary",
+  "方法论": "type/howto",
+  "网页剪藏": "type/clipping",
+  "重要": "quality/high-value",
+  "待整理": "status/inbox",
+  "截图": "quality/needs-cleanup",
+  "课程": "area/learning"
+}

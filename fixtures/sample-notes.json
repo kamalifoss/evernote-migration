@@ -1,0 +1,50 @@
+[
+  {
+    "noteId": "sample-note-001",
+    "title": "公共图书馆 AI 归档方案",
+    "notebook": "AI",
+    "tags": [
+      "AI",
+      "Obsidian",
+      "方法论",
+      "总结"
+    ],
+    "sourceUrl": "",
+    "contentHtml": "<h2>目标</h2><p>为虚构的公共图书馆建立一套 AI 辅助的知识库流程。示例目录包含公开活动、馆藏分类和演示文档。</p>\n<h2>方法</h2><p>先在 Obsidian 建立统一目录，然后让 AI 依据演示资料提取关键词和来源信息。每条摘要由志愿者核对后进入共享目录。标签可用来检索相似活动和不同版本。</p>\n<h2>验收</h2><ul><li>使用虚构记录练习导入和校验。</li><li>为每一条目录保留来源，并人工检查标签。</li><li>用同一组演示记录复查分类结果。</li></ul>",
+    "contentText": " 目标  为虚构的公共图书馆建立一套 AI 辅助的知识库流程。示例目录包含公开活动、馆藏分类和演示文档。 \n 方法  先在 Obsidian 建立统一目录，然后让 AI 依据演示资料提取关键词和来源信息。每条摘要由志愿者核对后进入共享目录。标签可用来检索相似活动和不同版本。 \n 验收   使用虚构记录练习导入和校验。  为每一条目录保留来源，并人工检查标签。  用同一组演示记录复查分类结果。  ",
+    "attachments": [],
+    "images": [],
+    "created": "2031-01-03T08:00:00Z",
+    "updated": "2031-01-05T08:00:00Z"
+  },
+  {
+    "noteId": "sample-note-002",
+    "title": "展示公告的网页剪藏",
+    "notebook": "剪藏",
+    "tags": [
+      "网页剪藏"
+    ],
+    "sourceUrl": "https://example.org/exhibit",
+    "contentHtml": "<p>这是一段虚构的网页摘录。</p>",
+    "contentText": "这是一段虚构的网页摘录。",
+    "attachments": [],
+    "images": [],
+    "created": "2031-01-03T08:00:00Z",
+    "updated": "2031-01-05T08:00:00Z"
+  },
+  {
+    "noteId": "sample-note-003",
+    "title": "纸本目录的归档清单",
+    "notebook": "示例笔记",
+    "tags": [
+      "待整理"
+    ],
+    "sourceUrl": "",
+    "contentHtml": "<h2>待办</h2><p>给演示目录加上标签。</p>",
+    "contentText": "待办：给演示目录加上标签。",
+    "attachments": [],
+    "images": [],
+    "created": "2031-01-03T08:00:00Z",
+    "updated": "2031-01-05T08:00:00Z"
+  }
+]

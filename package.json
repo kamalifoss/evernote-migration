@@ -1,0 +1,38 @@
+{
+  "name": "evernote-migration",
+  "version": "0.1.0",
+  "private": true,
+  "author": "kamalifoss",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "demo": "node src/cli.mjs demo",
+    "mcp:stdio": "node src/mcp-server.mjs",
+    "doctor": "node src/cli.mjs doctor",
+    "phase0": "node src/cli.mjs phase0",
+    "probe": "node src/cli.mjs probe",
+    "oauth:start": "node src/cli.mjs oauth-start",
+    "list": "node src/cli.mjs list",
+    "notebooks": "node src/cli.mjs notebooks",
+    "tags": "node src/cli.mjs tags",
+    "context": "node src/cli.mjs context",
+    "map:tags": "node src/cli.mjs map-tags",
+    "review:search": "node src/cli.mjs review-search",
+    "import:approved": "node src/cli.mjs import-approved",
+    "evaluate": "node src/cli.mjs evaluate sample-note-001",
+    "export": "node src/cli.mjs export sample-note-001",
+    "test": "node --test",
+    "auth:token": "node src/oauth/token-setup.mjs",
+    "archive:inventory": "node src/archive-cli.mjs inventory",
+    "archive:run": "node src/archive-cli.mjs run",
+    "archive:verify": "node src/archive-cli.mjs verify"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "evernote": "^2.0.5",
+    "turndown": "7.2.4",
+    "turndown-plugin-gfm": "1.0.2",
+    "zod": "^4.3.6",
+    "@mixmark-io/domino": "2.2.0"
+  }
+}
